@@ -212,7 +212,7 @@ Input (224×224×3)
 
 **Rohan Raj**  
 Machine Learning Course — Phase 2 Project  
-June 2025
+June 2026
 
 ---
 
