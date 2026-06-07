@@ -76,7 +76,7 @@ bridge-defect-classification/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/bridge-defect-classification.git
+git clone https://github.com/RohanRaj369/bridge-defect-classification.git
 cd bridge-defect-classification
 ```
 
@@ -210,7 +210,7 @@ Input (224×224×3)
 
 ## 👤 Author
 
-**Rohan**  
+**Rohan Raj**  
 Machine Learning Course — Phase 2 Project  
 June 2025
 
